@@ -1,0 +1,73 @@
+[
+  {
+    "id": 1,
+    "countryName": "Japan",
+    "capital": "Tokyo",
+    "population": 125800000,
+    "fact": "Japan has more than 5.5 million vending machines, offering everything from drinks to fresh flowers."
+  },
+  {
+    "id": 2,
+    "countryName": "Canada",
+    "capital": "Ottawa",
+    "population": 39000000,
+    "fact": "Canada has the longest coastline in the world, stretching over 202,000 kilometers."
+  },
+  {
+    "id": 3,
+    "countryName": "Bhutan",
+    "capital": "Thimphu",
+    "population": 787000,
+    "fact": "Bhutan measures its success using Gross National Happiness instead of GDP."
+  },
+  {
+    "id": 4,
+    "countryName": "Australia",
+    "capital": "Canberra",
+    "population": 26000000,
+    "fact": "Australia is home to more kangaroos than humans."
+  },
+  {
+    "id": 5,
+    "countryName": "Iceland",
+    "capital": "Reykjavik",
+    "population": 380000,
+    "fact": "Iceland has no standing army and is one of the safest countries in the world."
+  },
+  {
+    "id": 6,
+    "countryName": "India",
+    "capital": "New Delhi",
+    "population": 1428000000,
+    "fact": "India is the world’s largest democracy with over 900 million eligible voters."
+  },
+  {
+    "id": 7,
+    "countryName": "Egypt",
+    "capital": "Cairo",
+    "population": 110000000,
+    "fact": "The Great Pyramid of Giza is the only one of the Seven Wonders of the Ancient World still standing."
+  },
+  {
+    "id": 8,
+    "countryName": "Finland",
+    "capital": "Helsinki",
+    "population": 5600000,
+    "fact": "Finland is known as the land of a thousand lakes — but actually has around 188,000 lakes."
+  },
+  {
+    "id": 9,
+    "countryName": "Brazil",
+    "capital": "Brasília",
+    "population": 214000000,
+    "fact": "Brazil is home to the Amazon Rainforest, which produces 20% of the world's oxygen."
+  },
+  {
+    "id": 10,
+    "countryName": "Switzerland",
+    "capital": "Bern",
+    "population": 8900000,
+    "fact": "Switzerland has 7000+ lakes, and you are never more than 10 miles from one."
+  }
+]
+
